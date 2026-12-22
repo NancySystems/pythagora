@@ -64,3 +64,4 @@ Adopt the habit of running the tests after every single prompt, even the trivial
 Pythagora is a product of its respective vendor. Windows is a trademark of Microsoft Corporation. This page is an independent write-up and is not affiliated with or endorsed by the Pythagora team.
 
 <!-- m:fec9d663fd -->
+
